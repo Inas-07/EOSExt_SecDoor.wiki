@@ -1,5 +1,6 @@
 ## Important note:
-The generated template would set `"Prefix"`, `"Postfix"`, `"TextToReplace"` to `null` by default, which is actually an invalid value.
+The generated template would set `"Prefix"`, `"Postfix"`, `"TextToReplace"` to `null` by default, which is actually an ___invalid___ value.
+
 Please instead copy-paste a template from the following section.
 
 ## Template with explanation
